@@ -1,0 +1,4 @@
+# Isacc Klient allowlist: one Minecraft name per line.
+# Put a # in front of anything that is only a note.
+8frmFAVELA
+IsaccMC
